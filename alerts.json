@@ -1,9 +1,10 @@
 {
-  "updatedAt": "2026-12-05T13:46:57.834Z",
+  "updatedAt": "2026-12-05T21:35:59.982Z",
   "feedTimestamp": "2026-12-05T13:46:38.000Z",
   "windowDays": 7,
   "count": 0,
   "plannedCount": 0,
   "alerts": [],
-  "planned": []
+  "planned": [],
+  "fetchError": "fetch failed"
 }
